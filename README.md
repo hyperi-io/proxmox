@@ -1,6 +1,6 @@
 # Proxmox Post-Installation Toolkit
 
-[![License](https://img.shields.io/badge/license-Apache%202.0-green.svg)](LICENSE)
+[![Licence](https://img.shields.io/github/license/hyperi-io/proxmox)](https://github.com/hyperi-io/proxmox/blob/main/LICENSE)
 [![Proxmox](https://img.shields.io/badge/Proxmox-9.x-orange.svg)](https://www.proxmox.com/)
 
 Idempotent scripts for Proxmox VE post-installation configuration. Brought to you by the hoopy froods at HyperSec.
